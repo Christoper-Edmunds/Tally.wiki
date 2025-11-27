@@ -1,0 +1,1 @@
+This is where i'll keep dev blogs so i can reference the progress i've made. 
