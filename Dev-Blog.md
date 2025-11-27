@@ -1,1 +1,3 @@
 This is where i'll keep dev blogs so i can reference the progress i've made. 
+
+[Blog 1](https://github.com/Christoper-Edmunds/Tally/wiki/Dev-Blog:-1)
