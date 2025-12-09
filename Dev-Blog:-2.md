@@ -1,5 +1,3 @@
-# Dev Blog: 2
-
 Continued work on learning and growing EF Core database work. The database is in a good condition, scalar is also set up and ready to go.
 
 <img width="1402" height="1058" alt="image" src="https://github.com/user-attachments/assets/9bb6d140-07eb-42ce-ad1b-bb3e7af2eeb6" />
