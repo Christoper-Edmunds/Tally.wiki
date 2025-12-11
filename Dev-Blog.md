@@ -6,4 +6,4 @@ This is where i'll keep dev blogs so i can reference the progress i've made.
 
 [Blog 2](https://github.com/Christoper-Edmunds/Tally/wiki/Dev-Blog:-2)
 
-[Blog 3](https://github.com/Christoper-Edmunds/Tally/wiki/Blog-3)
+[Blog 3](https://github.com/Christoper-Edmunds/Tally/wiki/Dev-Blog:-3)
