@@ -1,4 +1,4 @@
 We have working endpoints! Login and Register functionality work and support JWT tokens and token refreshing and all the fun stuff. 
 
-<img width="1250" height="680" alt="image" src="https://github.com/user-attachments/assets/acaed8c5-f41b-4173-8f6a-a8bcc1144c21" />
+<img width="2554" height="599" alt="image" src="https://github.com/user-attachments/assets/e0cfa6e1-06ec-4eb9-bc9f-3e9cda64dccb" />
 
