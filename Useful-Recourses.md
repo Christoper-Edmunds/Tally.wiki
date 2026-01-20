@@ -1,0 +1,1 @@
+Setting up a local dev enviroment for testing using Kubernetes, Proxmox and Terraform. https://blog.stonegarden.dev/articles/2024/08/talos-proxmox-tofu/
